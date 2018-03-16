@@ -18,6 +18,7 @@
 
 ### FluxJS
  - FluxJS master
+ - ASTInterpreter2 master
  - BSON master
 
 ### MLDatasets
