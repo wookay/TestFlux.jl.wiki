@@ -19,6 +19,7 @@
 ### FluxJS
  - FluxJS master
  - ASTInterpreter2 master
+ - DebuggerFramework master
  - BSON master
 
 ### MLDatasets
