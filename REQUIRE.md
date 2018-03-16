@@ -19,3 +19,8 @@
 ### FluxJS
  - FluxJS master
  - BSON master
+
+### MLDatasets
+ - MLDatasets master
+ - DataDeps v0.2.2
+ - HTTP v0.5.7
