@@ -11,7 +11,6 @@
  - ZipFile master
  - AbstractTrees master
  - Reexport v0.0.3
-
  - ForwardDiff v0.5.1
  - DiffRules master
  - SpecialFunctions v0.3.1
